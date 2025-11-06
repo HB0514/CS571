@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
   plugins: [react()],
-  base: '/CS571/',   // ☆ GitHub 레포 이름과 동일
+  base: '/CS571/',
 })
